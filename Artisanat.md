@@ -73,7 +73,7 @@
   * Plume
 
 
-# Matériaux non consommables à collectionner
+# Matériaux non consommables à ramasser
 * Bois
 * Pierre
 * Fer
@@ -82,7 +82,15 @@
 * Cuir
 
 
-
-
 # Recettes
-* 
+## A produire sans atelier
+* Bois + Fil + Pierre --> Masse rudimentaire
+* Bois + Fil + Pierre taillée --> Hache rudimentaire
+
+## A produire dans un atelier de tailleur de pierre
+* Pierre --> Pierre taillée
+
+## A produire dans un tour à bois
+* Bois --> Javelot
+* Bois + Fil --> Arc
+* Bois + Plume + Pierre --> Flèche
