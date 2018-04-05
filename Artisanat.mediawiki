@@ -84,7 +84,7 @@
 * Bois
 * Pierre
 * Fer
-* Charbon
+* Charbon ?
 * Tissu
 * Cuir
 
@@ -98,6 +98,11 @@
 * Pierre --> Pierre taillée
 
 ## A produire dans un tour à bois
-* Bois --> Javelot
 * Bois + Fil --> Arc
 * Bois + Plume + Pierre --> Flèche
+* Bois + Pierre --> Javelot
+
+## A produire dans une forge
+* Métal --> Lame de couteau
+* Métal --> Tête de hache
+* Métal --> Fer de lance
