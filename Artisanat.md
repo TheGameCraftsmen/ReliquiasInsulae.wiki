@@ -1,0 +1,89 @@
+# Nourriture
+
+## A ramasser sans outil
+* Pomme, Orange, Tomate
+  * consommable immédiatement
+  * périssable
+* Mûre
+  * consommable immédiatement
+  * périssable
+  * risque de blessure lors de la cueillette si le héros ne porte pas de gants ?
+* Blé, Riz, Millet, Orge
+  * non périssable ?
+  * à faire cuire avant de consommer
+* Café
+  * non périssable
+  * à faire cuire avant de consommer
+  * atténue le malus de la fatigue
+* Noix
+  * consommable immédiatement
+  * non périssable ?
+* Miel
+  * consommable immédiatement
+  * non périssable ?
+  * risque de piqûre d'insecte lors de la collecte
+* Champignon
+  * périssable
+  * à faire cuire avant de consommer
+  * peut provoquer un empoisonnement ?
+* Fruit de mer / Coquillage
+  * périssable
+  * à faire cuire avant de consommer
+  * peut provoquer un empoisonnement ?
+* Algue ?
+
+## A ramasser avec une pioche
+* Pomme de terre, Truffe
+  * périssable
+  * à faire cuire avant de consommer
+
+## A ramasser avec une canne à pèche
+* Poisson
+  * périssable
+  * peut-être consommé cru ou cuit
+
+## A ramasser sur le cadavre d'un animal
+* Viande
+  * périssable
+  * à faire cuire avant de consommer
+
+## A collecter sur des animaux vivants
+* Lait (sur Vaches, Brebis, Chèvres)
+* Oeuf (sur Poules)
+* Urine / Bouse ?
+
+# Loots possibles sur les cadavres d'animaux
+
+## Général
+* Sang
+* Viande
+* Graisse
+* Os
+* Peau / Cuir
+* Tendon (Fil)
+
+## Cas particulier
+* Mouton
+  * Laine
+* Cheval
+  * Crin
+* Vache
+  * Corne
+* Oiseau
+  * Plume
+
+
+
+# Matériaux collectionnables
+* Bois
+* Pierre
+* Fer
+* Charbon
+* Tissu
+* Cuir
+
+
+
+
+# Recettes
+* 
