@@ -95,11 +95,14 @@
 * Bois + Fil + Pierre --> Masse rudimentaire
 * Bois + Fil + Pierre taillée --> Hache rudimentaire
 * Bois + Fil + Tête de hache en métal --> Hache intermédiaire
+* Javelot rudimentaire + Fil + Pierre taillée --> Lance rudimentaire
+* Fil + Cuir --> Fronde
 
 ## A produire dans un tour à bois
+* Bois --> Sarbacane
 * Bois + Fil --> Arc
-* Bois + Plume + Pierre --> Flèche
-* Bois + Fil + Pierre --> Lance rudimentaire
+* Bois + Plume + Pierre taillée --> Flèche
+* Bois --> Javelot rudimentaire
 
 ## A produire dans une forge
 * Métal --> Lame de couteau en métal
