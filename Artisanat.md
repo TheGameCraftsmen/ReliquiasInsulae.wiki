@@ -73,8 +73,7 @@
   * Plume
 
 
-
-# Matériaux collectionnables
+# Matériaux non consommables à collectionner
 * Bois
 * Pierre
 * Fer
