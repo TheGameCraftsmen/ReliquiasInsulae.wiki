@@ -1,3 +1,10 @@
+# Sommaire
+
+- [Nourriture](#nourriture)
+- [Loots possibles sur les cadavres d'animaux](#loots-possibles-sur-les-cadavres-danimaux)
+- [Matériaux non consommables à ramasser](#materiaux-non-consommables-a-ramasser)
+- [Recettes](#recettes)
+
 # Nourriture
 
 ## A ramasser sans outil
