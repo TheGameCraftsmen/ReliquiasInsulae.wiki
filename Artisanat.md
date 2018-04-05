@@ -91,18 +91,17 @@
 
 # Recettes
 ## A produire sans atelier
+* Pierre --> Pierre taillée
 * Bois + Fil + Pierre --> Masse rudimentaire
 * Bois + Fil + Pierre taillée --> Hache rudimentaire
-
-## A produire dans un atelier de tailleur de pierre
-* Pierre --> Pierre taillée
+* Bois + Fil + Tête de hache en métal --> Hache intermédiaire
 
 ## A produire dans un tour à bois
 * Bois + Fil --> Arc
 * Bois + Plume + Pierre --> Flèche
-* Bois + Pierre --> Javelot
+* Bois + Fil + Pierre --> Lance rudimentaire
 
 ## A produire dans une forge
-* Métal --> Lame de couteau
-* Métal --> Tête de hache
-* Métal --> Fer de lance
+* Métal --> Lame de couteau en métal
+* Métal --> Tête de hache en métal
+* Métal --> Fer de lance en métal
