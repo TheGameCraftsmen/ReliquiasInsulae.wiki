@@ -13,7 +13,7 @@
   * Quand un développeur commence à travailler sur un ticket, il le déplace vers le pipeline "En cours"
   * Quand il termine son travail, il le déplace vers "A tester"
   * Quand un testeur (différent du développeur) termine les tests, il le déplace vers "Validé"
-  * Les tickets validés sont clos lorsqu'une une release est produite
+  * Les tickets validés sont clos lorsqu'une release est produite
 
 * Tous les tickets liés à un même thème sont regroupés dans des Epic
 
@@ -23,3 +23,4 @@
     * Le type "bug " est réservé aux tickets pour lesquels une fonctionnalité n'a pas le comportement attendu
     * Le type "feature" est utilisé pour les demandes de nouvelle fonctionnalité
     * Le type "performance" doit être utilisé pour les fonctionnalités qui répondent au besoin mais pourraient le faire avec de meilleures optimisations ou en consommant moins de ressources
+    * Le type "quality assurance" est prévu pour les demandes qui contrôlent l'intégrité des données et diminuent les risques de bugs (tests automatisés, benchmarks, ...)
