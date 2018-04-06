@@ -24,3 +24,4 @@
     * Le type "feature" est utilisé pour les demandes de nouvelle fonctionnalité
     * Le type "performance" doit être utilisé pour les fonctionnalités qui répondent au besoin mais pourraient le faire avec de meilleures optimisations ou en consommant moins de ressources
     * Le type "quality assurance" est prévu pour les demandes qui contrôlent l'intégrité des données et diminuent les risques de bugs (tests automatisés, benchmarks, ...)
+  * Chaque ticket devrait impacter au moins une couche applicative (et éventuellement plusieurs)
