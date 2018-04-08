@@ -108,3 +108,7 @@
 * Métal --> Lame de couteau en métal
 * Métal --> Tête de hache en métal
 * Métal --> Fer de lance en métal
+
+Bois d'if --> branche d'if --> fabrique d'arc
+Abattage d'un pin --> possibilité de looter de la résine --> peut-être utilisé comme colle
+Fabrication d'une flèche --> Bois de cèdre (ou cyprès) + plumes + colle + pierre taillée + fil
