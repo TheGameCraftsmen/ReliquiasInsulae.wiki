@@ -114,3 +114,24 @@ Bois d'if --> branche d'if --> fabrique d'arc
 Abattage d'un pin --> possibilité de looter de la résine --> peut-être utilisé comme colle 
 
 Fabrication d'une flèche --> Bois de cyprès (ou frêne ou bouleau ou bambou ou cèdre) + plumes + colle + pierre taillée 
+
+## Bois à flèche
+
+* Bambou ++++
+* Viorne +++
+* Cornouiller +++
+* Cèdre +++
+* Cyprès +++
+* Frêne ++
+* Aulne ++
+* Noisetier ++
+* Sorbier ++
+* Pin ++
+* Sapin ++
+* Bouleau +
+* If +
+* Hêtre +
+* Charme +
+* Mélèze +
+* Chèvrefeuille +
+
