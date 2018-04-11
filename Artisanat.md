@@ -143,13 +143,15 @@ Fabrication d'une flèche --> Bois de cyprès (ou frêne ou bouleau ou bambou ou
 ## Arc
 * Carquois
   * La qualité détermine la cadence de tir
-* Flèche
-  * La pointe ajoute des DoT (saignement) aux dégâts de base. Une meilleure qualité de pointe entraîne un plus grand pourcentage de dégâts ajoutés sous forme de DoT
-  * Le fût détermine les chances de récupérer la flèche intacte après le tir
-  * L'empennage (en plumes) détermine la précision du tir (les chances de toucher)
 * Arc
   * Le type d'arc détermine la portée et les dégâts 
     * Arc court = faible portée, gros dégâts
     * Arc long = grande portée, faible dégâts
   * Le bois détermine la puissance (les dégâts de base) et la durabilité
   * La corde détermine ?
+* Flèche
+  * La pointe ajoute des DoT (saignement) aux dégâts de base. Une meilleure qualité entraîne un plus grand pourcentage de dégâts ajoutés sous forme de DoT
+    * Pointe en pierre grossière = 10% des dégâts de base ajoutés sous forme de saignement
+    * Pointe en acier affûté = 100% des dégâts de base ajoutés sous forme de saignement
+  * Le fût détermine les chances de récupérer la flèche intacte après le tir
+  * L'empennage (en plumes) détermine la précision du tir (les chances de toucher)
