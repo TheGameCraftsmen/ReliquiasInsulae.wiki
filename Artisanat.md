@@ -155,3 +155,10 @@ Fabrication d'une flèche --> Bois de cyprès (ou frêne ou bouleau ou bambou ou
     * Pointe en acier affûté = 100% des dégâts de base ajoutés sous forme de saignement
   * Le fût détermine les chances de récupérer la flèche intacte après le tir
   * L'empennage (en plumes) détermine la précision du tir (les chances de toucher)
+
+## Terminologie
+
+* Ferrifère = qui contient du Fer
+* Aurifère = qui contient de l'Or
+* Cuprifère = qui contient du Cuivre
+* Stannifère = qui contient de l'Etain
