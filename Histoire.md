@@ -10,7 +10,7 @@ Pour une raison que tous ignorent, l'Empereur ordonne également qu'un groupe de
 
 Les 3 premiers jours se déroulent sans incident majeur. Au 4<sup>ème</sup> jour, les bateaux atteignent la pointe de l'Armorique et mettent le cap au sud-ouest, en direction de la Galice. Les vagues tumultueuses de l'Atlantique rendent malade une partie des légionnaires. Les galériens, rompus aux conditions difficiles, tiennent bon.
 
-Au soir du 5<sup>ème</sup> jour, les côtes de l'Hispanie ne sont pas visibles. Beaucoup de soldats sont visiblement déçus.
+Au soir du 5<sup>ème</sup> jour, les côtes de l'Hispanie ne sont pas visibles. Beaucoup de soldats paraissent déçus.
 
 Le 6<sup>ème</sup> jour, le temps s'améliore, les bateaux avancent visiblement à un bon rythme mais, le soir venu, toujours pas de terre en vue. La déception se mue progressivement en inquiétude.
 
