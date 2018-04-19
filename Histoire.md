@@ -14,12 +14,14 @@ Au soir du 5<sup>ème</sup> jour, les côte de l'Hispanie ne sont pas visibles. 
 
 Le 6<sup>ème</sup> jour, le temps s'améliore, les bateaux avancent visiblement à un bon rythme mais, le soir venu, toujours pas de terre en vue. La déception se mue progressivement en inquiétude.
 
-La rameurs poursuivent leurs efforts pendant toute la 7<sup>ème</sup> journée, sans plus de résultat que la veille. Les marins eux-mêmes commencent à se demander ce qui se passe.
+Les rameurs poursuivent leurs efforts pendant toute la 7<sup>ème</sup> journée, sans plus de résultat que la veille. Les marins eux-mêmes commencent à se demander ce qui se passe.
 
 Au soir du 8<sup>ème</sup> jour, les 3 galères sont toujours en pleine mer et les esprits commencent à s'échauffer. Des disputent éclatent entre les rameurs et les officiers de pont. Une dizaine de rameurs sont exécutés.
 
 Le 9<sup>ème</sup> jour est étonnamment calme. Vers le milieu de la journée, la météo recommence à se dégrader. Une forte pluie accompagnée d'orages s'abat sur les vaisseaux en début de soirée et continue pendant toute la nuit.
 
-Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère est en train de s'éloigner en direction de l'est.
+Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère a déserté. Elle est en train de s'éloigner en direction de l'est et a presque atteint l'horizon. Elle a probablement en 4 et 6h d'avance sur les 2 autres. Le capitaine de la flotte ordonne de les prendre en chasse mais le vaisseau renégat semble avoir des vents plus favorables. Le soir venu, son avance semble même s'être accentuée.
+
+Après une nouvelle nuit de tempête, l'aube du 11<sup>ème</sup> jour se lève. Le troisième bateau a entièrement disparu. Le capitaine ordonne de remettre le cap au sud.
 
  des cris se font entendre dans le bateau de queue. Une mutinerie est en cours. 
