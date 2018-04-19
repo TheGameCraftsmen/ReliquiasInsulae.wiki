@@ -20,8 +20,12 @@ Au soir du 8<sup>ème</sup> jour, les 3 galères sont toujours en pleine mer et 
 
 Le 9<sup>ème</sup> jour est étonnamment calme. Vers le milieu de la journée, la météo recommence à se dégrader. Une forte pluie accompagnée d'orages s'abat sur les vaisseaux en début de soirée et continue pendant toute la nuit. Des vagues de plus de 20 pieds mettent les coques à rude épreuve.
 
-Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère a déserté. Elle est en train de s'éloigner en direction de l'est et a presque atteint l'horizon. Elle a probablement entre 4 et 6h d'avance sur les 2 autres. Le capitaine de la flotte ordonne de les prendre en chasse mais le vaisseau renégat semble avoir des vents plus favorables. Le soir venu, son avance semble même s'être accentuée.
+Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère a déserté. Elle est en train de s'éloigner en direction de l'est et a presque atteint l'horizon. Elle a probablement entre 4 et 6 heures d'avance sur les 2 autres. Le capitaine de la flotte ordonne de les prendre en chasse mais le vaisseau renégat semble avoir des vents plus favorables. Le soir venu, son avance semble même s'être accentuée.
 
-Après une nouvelle nuit de tempête, l'aube du 11<sup>ème</sup> jour se lève. Le troisième bateau a entièrement disparu. Le capitaine ordonne de remettre le cap au sud.
+Après une nouvelle nuit de tempête, l'aube du 11<sup>ème</sup> jour se lève et le troisième bateau a entièrement disparu. Le capitaine ordonne de remettre le cap au sud.
 
- des cris se font entendre dans le bateau de queue. Une mutinerie est en cours. 
+Le 11<sup>ème</sup>, 12<sup>ème</sup> et 13<sup>ème</sup> jour passent sans qu'une terre apparaisse à l'horizon. Le temps redevient plus clément.
+
+Dans la matinée du 14<sup>ème</sup> jour, des cris se font entendre dans le bateau de queue. Une mutinerie est en cours. Les esclaves du bateau de tête profitent de l'agitation pour tenter de se libérer eux aussi. Mais ils ne sont pas assez nombreux à y parvenir : une vingtaine tout au plus et ils sont promptement mis à mort par les soldats. Dans la bateau de queue, la situation est très différente : les mutins sont parvenus à prendre le contrôle du bateau et à assassiner officiers, marins et légionnaires.
+
+Le capitaine ordonne qu'on charge leur bateau pour le couler mais la manœuvre échoue et les esclaves, armés d'épées volées aux légionnaires, sautent à l'abordage de la première trirème.
