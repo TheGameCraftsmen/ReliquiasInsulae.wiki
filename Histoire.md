@@ -10,17 +10,17 @@ Pour une raison que tous ignorent, l'Empereur ordonne également qu'un groupe de
 
 Les 3 premiers jours se déroulent sans incident majeur. Au 4<sup>ème</sup> jour, les bateaux atteignent la pointe de l'Armorique et mettent le cap au sud-ouest, en direction de la Galice. Les vagues tumultueuses de l'Atlantique rendent malade une partie des légionnaires. Les galériens, rompus aux conditions difficiles, tiennent bon.
 
-Au soir du 5<sup>ème</sup> jour, les côte de l'Hispanie ne sont pas visibles. Beaucoup de soldats sont visiblement déçus.
+Au soir du 5<sup>ème</sup> jour, les côtes de l'Hispanie ne sont pas visibles. Beaucoup de soldats sont visiblement déçus.
 
 Le 6<sup>ème</sup> jour, le temps s'améliore, les bateaux avancent visiblement à un bon rythme mais, le soir venu, toujours pas de terre en vue. La déception se mue progressivement en inquiétude.
 
-Les rameurs poursuivent leurs efforts pendant toute la 7<sup>ème</sup> journée, sans plus de résultat que la veille. Les marins eux-mêmes commencent à se demander ce qui se passe.
+Les esclaves rameurs poursuivent leurs efforts pendant toute la 7<sup>ème</sup> journée, sans plus de résultat que la veille. Les marins eux-mêmes commencent à se demander ce qui se passe.
 
 Au soir du 8<sup>ème</sup> jour, les 3 galères sont toujours en pleine mer et les esprits commencent à s'échauffer. Des disputent éclatent entre les rameurs et les officiers de pont. Une dizaine de rameurs sont exécutés.
 
-Le 9<sup>ème</sup> jour est étonnamment calme. Vers le milieu de la journée, la météo recommence à se dégrader. Une forte pluie accompagnée d'orages s'abat sur les vaisseaux en début de soirée et continue pendant toute la nuit.
+Le 9<sup>ème</sup> jour est étonnamment calme. Vers le milieu de la journée, la météo recommence à se dégrader. Une forte pluie accompagnée d'orages s'abat sur les vaisseaux en début de soirée et continue pendant toute la nuit. Des vagues de plus de 20 pieds mettent les coques à rude épreuve.
 
-Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère a déserté. Elle est en train de s'éloigner en direction de l'est et a presque atteint l'horizon. Elle a probablement en 4 et 6h d'avance sur les 2 autres. Le capitaine de la flotte ordonne de les prendre en chasse mais le vaisseau renégat semble avoir des vents plus favorables. Le soir venu, son avance semble même s'être accentuée.
+Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère a déserté. Elle est en train de s'éloigner en direction de l'est et a presque atteint l'horizon. Elle a probablement entre 4 et 6h d'avance sur les 2 autres. Le capitaine de la flotte ordonne de les prendre en chasse mais le vaisseau renégat semble avoir des vents plus favorables. Le soir venu, son avance semble même s'être accentuée.
 
 Après une nouvelle nuit de tempête, l'aube du 11<sup>ème</sup> jour se lève. Le troisième bateau a entièrement disparu. Le capitaine ordonne de remettre le cap au sud.
 
