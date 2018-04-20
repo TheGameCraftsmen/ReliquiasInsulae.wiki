@@ -37,3 +37,7 @@ La révolte est finalement matée mais le capitaine de la première trirème et 
 Lors de la tentative ratée d'éperonnage, les 2 vaisseaux ont été endommagés et des voies d'eau sont ouvertes. On choisi de laisser couler la seconde trirème, qui est la plus touchée. Sur le dernier navire restant, une vingtaine d'esclaves se relaient en permanence pour écoper l'eau.
 
 Le plus gradé des marins survivants prend le commandement et ordonne un cap à l'est, pour retrouver la terre au plus vite.
+
+# Le désespoir
+
+Au cours de la 15<sup>ème</sup> journée, la fatigue extrême des rameurs se fait sentir. Après la mort d'épuisement de 2 d'entre eux, le nouveau capitaine décide de ralentir la cadence. Malgré cela, en fin d'après-midi, un esclave succombe à une fièvre hémorragique. Son sang &ndash;qui coule de son nez, de ses yeux, de ses oreilles et de son anus&ndash; se répand au fond de la cale et se mélange à l'eau infiltrée.
