@@ -48,7 +48,7 @@ Au 18<sup>ème</sup> soir, le capitaine ordonne l'abattage de tous les esclaves 
 
 Les premiers esclaves meurent de soif au 19<sup>ème</sup> jour et leur nombre augmente fortement au 20<sup>ème</sup>. Au matin du 21<sup>ème</sup> jour, les esclaves ne sont plus suffisamment nombreux pour permettre au vaisseau d'avancer. On leur permet d'arrêter leurs efforts et on les laisse mourir dans la cale. Quelques-uns décident de se dévorer entre eux, dans l'espoir de rester en vie 1 ou 2 jours de plus. D'autres tentent de boire de l'eau de mer et sont immédiatement pris de vomissements.
 
-Les réserves d'eau douce sont épuisées au cours du 22<sup>ème</sup> jour. Le navire continue d'avancer à très faible allure en direction de l'est, poussé par des vents favorables. Parmi les soldats qui avaient été blessés lors de la mutinerie, 2 sont parvenus à se rétablir, ce qui porte à 9 le nombre de légionnaires valides. Les autres sont morts, soit de la fièvre, soit de la gangrène. Plus personne ne vide l'eau qui s'accumule dans la cale.
+Les réserves d'eau douce sont épuisées au cours du 22<sup>ème</sup> jour. Le navire continue d'avancer à très faible allure en direction de l'est, poussé par des vents favorables. Parmi les soldats qui avaient été blessés lors de la mutinerie, 2 sont parvenus à se rétablir, ce qui porte à 9 le nombre de légionnaires valides. Les autres sont morts, soit de la fièvre, soit de la gangrène. Plus personne ne vide l'eau de mer qui s'accumule dans la cale.
 
 # L'espoir
 
