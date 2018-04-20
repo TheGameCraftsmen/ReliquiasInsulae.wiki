@@ -34,6 +34,6 @@ Le capitaine ordonne qu'on charge la galère rebelle pour la couler mais la man�
 
 La révolte est finalement matée mais le capitaine de la première trirème et le centurion Civilis meurent au combat. De nombreux légionnaires sont également blessés ou tués.
 
-Lors de la tentative ratée d'éperonnage, les 2 vaisseaux ont été endommagés et des voies d'eau sont ouvertes. On choisi de laisser couler la seconde trirème, qui est la plus touchée. Sur la dernière trirème restante, une vingtaine d'esclaves se relaient en permanence pour écoper l'eau.
+Lors de la tentative ratée d'éperonnage, les 2 vaisseaux ont été endommagés et des voies d'eau sont ouvertes. On choisi de laisser couler la seconde trirème, qui est la plus touchée. Sur le dernier navire restant, une vingtaine d'esclaves se relaient en permanence pour écoper l'eau.
 
 Le plus gradé des marins survivants prend le commandement et ordonne un cap à l'est, pour retrouver la terre au plus vite.
