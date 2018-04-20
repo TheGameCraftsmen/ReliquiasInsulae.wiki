@@ -34,7 +34,7 @@ Dans la matinée du 14<sup>ème</sup> jour, des cris se font entendre dans le ba
 
 Le capitaine ordonne qu'on charge la galère rebelle pour la couler mais la manœuvre échoue et les esclaves insurgés, armés d'épées volées aux légionnaires, sautent à l'abordage de la première trirème. Une violente bataille s'ensuit.
 
-La révolte est finalement matée mais le capitaine des bateaux et le centurion Civilis meurent au combat. De nombreux légionnaires sont également blessés ou tués.
+La révolte est finalement matée mais le capitaine de la flotte et le centurion Civilis meurent au combat. De nombreux légionnaires sont également blessés ou tués.
 
 Lors de la tentative ratée d'éperonnage, les 2 vaisseaux ont été endommagés et des voies d'eau sont ouvertes. On choisi de laisser sombrer la seconde trirème qui est la plus touchée. 
 
