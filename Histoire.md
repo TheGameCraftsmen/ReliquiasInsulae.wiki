@@ -68,4 +68,6 @@ Pendant toute la 25<sup>ème</sup> journée, les vents contraires continuent de 
 
 Au matin du 26<sup>ème</sup> jour, le temps redevient orageux et l'équipage comprend que les 7 hommes valides restants (2 marins et 5 légionnaires) ne sont plus capables de maintenir le navire à flot. Les hommes décident alors de tenter de rejoindre l'île à la nage. Ils grimpent sur des tonneaux et des embarcations de fortune.
 
-La plupart se soient. Miraculeusement, l'un des légionnaire atteint la rive.
+La plupart se soient.
+
+Miraculeusement, l'un des légionnaire atteint la rive.
