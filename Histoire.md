@@ -26,6 +26,6 @@ Après une nouvelle nuit de tempête, l'aube du 11<sup>ème</sup> jour se lève 
 
 Le 11<sup>ème</sup>, 12<sup>ème</sup> et 13<sup>ème</sup> jour passent sans qu'une terre apparaisse à l'horizon. Le temps redevient plus clément.
 
-Dans la matinée du 14<sup>ème</sup> jour, des cris se font entendre dans le bateau de queue. Une mutinerie est en cours. Les esclaves du bateau de tête profitent de l'agitation pour tenter de se libérer eux aussi. Mais ils ne sont pas assez nombreux à y parvenir : une vingtaine tout au plus et ils sont promptement mis à mort par les soldats. Dans la bateau de queue, la situation est très différente : les mutins sont parvenus à prendre le contrôle du bateau et à assassiner officiers, marins et légionnaires.
+Dans la matinée du 14<sup>ème</sup> jour, des cris se font entendre dans le bateau de queue. Une mutinerie est en cours. Les esclaves du bateau de tête profitent de l'agitation pour tenter de se libérer eux aussi. Mais ils ne sont pas assez nombreux à y parvenir : une vingtaine tout au plus et ils sont promptement mis à mort par les soldats. Dans le bateau de queue, la situation est très différente : les mutins sont parvenus à prendre le contrôle du bateau et à assassiner officiers, marins et légionnaires.
 
 Le capitaine ordonne qu'on charge leur bateau pour le couler mais la manœuvre échoue et les esclaves, armés d'épées volées aux légionnaires, sautent à l'abordage de la première trirème.
