@@ -73,11 +73,9 @@ Ils décident alors de tenter de rejoindre l'île à la nage.
 Ils grimpent sur des tonneaux et des embarcations de fortune.
 
 Et s'élancent.
-
-<br/>
-
-<br/>
-
+\
+\
+\
 La traversée semble interminable.
 
 La plupart des hommes se noient.
