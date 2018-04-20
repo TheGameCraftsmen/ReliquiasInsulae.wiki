@@ -66,7 +66,11 @@ En début de soirée, le vent tourne et souffle puissamment vers l'ouest. Les ma
 
 Pendant toute la 25<sup>ème</sup> journée, les vents contraires continuent de bloquer la progression du bateau. Les soldats eux mêmes commencent à souffrir de la déshydratation. 2 d'entre eux meurent durant la nuit.
 
-Au matin du 26<sup>ème</sup> jour, le temps redevient orageux et l'équipage comprend que les 7 hommes valides restants (2 marins et 5 légionnaires) ne sont plus capables de maintenir le navire à flot. Les hommes décident alors de tenter de rejoindre l'île à la nage. Ils grimpent sur des tonneaux et des embarcations de fortune.
+Au matin du 26<sup>ème</sup> jour, le temps redevient orageux et l'équipage comprend que le navire n'atteindra jamais l'île. Les 7 hommes valides restants (2 marins et 5 légionnaires) ne sont plus assez nombreux pour maintenir le navire à flot. 
+
+Ils décident alors de tenter de rejoindre l'île à la nage.
+
+Ils grimpent sur des tonneaux et des embarcations de fortune.
 
 La plupart se soient.
 
