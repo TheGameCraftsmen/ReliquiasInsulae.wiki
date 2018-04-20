@@ -24,7 +24,7 @@ Les équipages des 2 premières trirèmes sont réveillés par des cris de la vi
 
 Après une nouvelle nuit de tempête, l'aube du 11<sup>ème</sup> jour se lève et le troisième navire a entièrement disparu. Le capitaine ordonne qu'on remette le cap au sud. 3 légionnaires dont le visage présente des boutons sont jetés par dessus bord pour prévenir tout risque d'une épidémie de variole.
 
-Le 11<sup>ème</sup>, 12<sup>ème</sup> et 13<sup>ème</sup> jour passent sans qu'une terre apparaisse à l'horizon. Le temps redevient plus clément mais les provisions commencent à manquer. Tous les hommes sont terrifiés.
+Le 11<sup>ème</sup>, 12<sup>ème</sup> et 13<sup>ème</sup> jour passent sans qu'une terre apparaisse à l'horizon. Le temps redevient plus clément mais les provisions commencent à manquer. La nourriture et l'eau sont rationnés. Tous les hommes sont terrifiés et assoiffés.
 
 Dans la matinée du 14<sup>ème</sup> jour, des cris se font entendre dans le bateau de queue. Une mutinerie est en cours. Les esclaves de la trirème de tête profitent de l'agitation pour tenter de se libérer eux aussi. Mais ils ne sont pas assez nombreux à y parvenir : une vingtaine tout au plus et ils sont promptement mis à mort par les soldats. Dans le bateau de queue, la situation est très différente : les mutins sont parvenus à prendre le contrôle du navire et à assassiner officiers, marins et légionnaires.
 
