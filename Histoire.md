@@ -55,3 +55,5 @@ Les réserves d'eau douce sont épuisées au cours du 22<sup>ème</sup> jour. Le
 Le 23<sup>ème</sup> matin, une terre apparaît à l'horizon. Le temps clair permet d'apercevoir une imposante montagne, que personne ne reconnait, probablement située à plus de 100 lieues du bateau. Au rythme actuel, il semble possible de l'atteindre en 3 jours de navigation. Les marins et les soldats encouragent les esclaves à se remettre au travail pour écoper l'eau mais ils ne sont alors plus qu'une douzaine et tous sont mourants.
 
 Les légionnaires et les marins s'accordent pour effectuer le travail eux mêmes. Ils sont tout juste assez nombreux pour empêcher le niveau de l'eau de monter mais ils ne parviennent pas à le faire redescendre.
+
+Le 24<sup>ème</sup> jour en fin d'après-midi, il reste environ 50 lieues à couvrir et il devient clair que la terre à l'horizon est une île volcanique.
