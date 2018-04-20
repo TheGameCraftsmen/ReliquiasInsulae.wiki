@@ -41,3 +41,8 @@ Le plus gradé des marins survivants prend le commandement et ordonne un cap à 
 # Le désespoir
 
 Au cours de la 15<sup>ème</sup> journée, la fatigue extrême des rameurs se fait sentir. Après la mort d'épuisement de 2 d'entre eux, le nouveau capitaine décide de ralentir la cadence. Malgré cela, en fin d'après-midi, un esclave succombe à une fièvre hémorragique. Son sang &ndash;qui coule de son nez, de ses yeux, de ses oreilles et de son anus&ndash; se répand au fond de la cale et se mélange à l'eau infiltrée. Les 10 esclaves qui participent au nettoyage de ce bouillon sont ensuite jeté à la mer dans le but, une fois de plus, d'endiguer les épidémies.
+
+Mais il est déjà trop tard. 4 nouveaux rameurs de la rangée inférieure sont pris de fièvre le lendemain et doivent être sacrifiés. Puis 7 autres le surlendemain et 11 le jour suivant.
+
+Au 18<sup>ème</sup> soir, le capitaine ordonne l'abattage de tous les esclaves du fond de cale encore en vie : 28 hommes. Les groupes restants (rameurs des rangées supérieures, marins et légionnaires) sont maintenus isolés les uns des autres. Les esclaves qui écopent l'eau de la brèche ont pour consigne de n'approcher personne. On les sait condamnés.
+
