@@ -40,4 +40,4 @@ Le plus gradé des marins survivants prend le commandement et ordonne un cap à 
 
 # Le désespoir
 
-Au cours de la 15<sup>ème</sup> journée, la fatigue extrême des rameurs se fait sentir. Après la mort d'épuisement de 2 d'entre eux, le nouveau capitaine décide de ralentir la cadence. Malgré cela, en fin d'après-midi, un esclave succombe à une fièvre hémorragique. Son sang &ndash;qui coule de son nez, de ses yeux, de ses oreilles et de son anus&ndash; se répand au fond de la cale et se mélange à l'eau infiltrée.
+Au cours de la 15<sup>ème</sup> journée, la fatigue extrême des rameurs se fait sentir. Après la mort d'épuisement de 2 d'entre eux, le nouveau capitaine décide de ralentir la cadence. Malgré cela, en fin d'après-midi, un esclave succombe à une fièvre hémorragique. Son sang &ndash;qui coule de son nez, de ses yeux, de ses oreilles et de son anus&ndash; se répand au fond de la cale et se mélange à l'eau infiltrée. Les 10 esclaves qui participent au nettoyage de ce bouillon sont ensuite jeté à la mer dans le but, une fois de plus, d'endiguer les épidémies.
