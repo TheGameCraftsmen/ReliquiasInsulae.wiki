@@ -78,4 +78,4 @@ La traversée semble interminable.
 
 La plupart des hommes se noient.
 
-Miraculeusement, l'un des légionnaire atteint la rive.
+Miraculeusement, un légionnaire atteint la rive.
