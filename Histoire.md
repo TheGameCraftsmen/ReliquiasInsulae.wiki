@@ -76,6 +76,6 @@ Et s'élancent.
 
 La traversée semble interminable.
 
-La plupart des hommes se soient.
+La plupart des hommes se noient.
 
 Miraculeusement, l'un des légionnaire atteint la rive.
