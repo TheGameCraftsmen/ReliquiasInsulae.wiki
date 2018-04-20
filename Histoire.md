@@ -60,7 +60,7 @@ Le 23<sup>ème</sup> matin, une terre apparaît à l'horizon. Le temps clair per
 
 Les légionnaires et les marins s'accordent pour effectuer le travail eux mêmes. Ils sont tout juste assez nombreux pour empêcher le niveau de l'eau de monter mais ils ne parviennent pas à le faire redescendre.
 
-Le 24<sup>ème</sup> jour en fin d'après-midi, il reste environ 30 lieues à couvrir et il devient clair que la terre à l'horizon est une île volcanique d'environ 10 lieues de large. La montagne en son centre est immense : probablement plus de 10000 pieds de haut. Son sommet est couvert de neige.
+Le 24<sup>ème</sup> jour en fin d'après-midi, il reste environ 30 lieues à couvrir et il devient clair que la terre à l'horizon est une île volcanique d'environ 10 lieues de large, du Nord au Sud. La montagne en son centre est immense : probablement plus de 10000 pieds de haut. Son sommet est couvert de neige.
 
 En début de soirée, le vent tourne et souffle puissamment vers l'ouest. Les marins doivent affaler les voiles pour que la trirème ne s'éloigne pas du but.
 
