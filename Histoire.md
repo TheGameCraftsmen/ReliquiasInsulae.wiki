@@ -20,7 +20,7 @@ Au soir du 8<sup>ème</sup> jour, les 3 galères sont toujours en pleine mer et 
 
 Le 9<sup>ème</sup> jour est étonnamment calme. Vers le milieu de la journée, la météo recommence à se dégrader. Une forte pluie accompagnée d'orages s'abat sur les vaisseaux en début de soirée et continue pendant toute la nuit. Des vagues de plus de 20 pieds mettent les coques à rude épreuve.
 
-Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère a déserté. Elle est en train de s'éloigner en direction de l'est et a presque atteint l'horizon. Elle a probablement entre 2 et 4 heures d'avance sur les 2 autres. Le capitaine de la flotte ordonne de la prendre en chasse mais le vaisseau renégat semble avoir des vents plus favorables. Le soir venu, son avance s'est même accentuée.
+Les équipages des 2 premières trirèmes sont réveillés par des cris de la vigie peu avant l'aube du 10<sup>ème</sup> jour : la troisième galère a déserté. Elle est en train de s'éloigner en direction de l'est et a presque atteint l'horizon. Elle a probablement entre 2 et 4 heures d'avance sur les autres. Le capitaine de la flotte ordonne de la prendre en chasse mais le vaisseau renégat semble avoir des vents plus favorables. Le soir venu, son avance s'est même accentuée.
 
 Après une nouvelle nuit de tempête, l'aube du 11<sup>ème</sup> jour se lève et le troisième navire a entièrement disparu. Le capitaine ordonne qu'on remette le cap au sud. 3 légionnaires dont le visage présente des boutons sont jetés par dessus bord pour prévenir tout risque d'épidémie de variole.
 
