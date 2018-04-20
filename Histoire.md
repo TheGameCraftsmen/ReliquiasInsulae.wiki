@@ -48,8 +48,10 @@ Au 18<sup>ème</sup> soir, le capitaine ordonne l'abattage de tous les esclaves 
 
 Les premiers esclaves meurent de soif au 19<sup>ème</sup> jour et leur nombre augmente fortement au 20<sup>ème</sup>. Au matin du 21<sup>ème</sup> jour, les esclaves ne sont plus suffisamment nombreux pour permettre au vaisseau d'avancer. On leur permet d'arrêter leurs efforts et on les laisse mourir dans la cale. Quelques-uns décident de se dévorer entre eux, dans l'espoir de rester en vie 1 ou 2 jours de plus.
 
-Les réserves d'eau sont épuisées au cours du 22<sup>ème</sup> jour. Le navire continue d'avancer à très faible allure en direction de l'est, poussé par des vents favorables. Parmi les soldats qui avaient été blessés lors de la mutinerie, 2 sont parvenus à se rétablir, ce qui porte à 9 le nombre de légionnaires valides. Les autres sont morts, soit de la fièvre, soit de la gangrène.
+Les réserves d'eau sont épuisées au cours du 22<sup>ème</sup> jour. Le navire continue d'avancer à très faible allure en direction de l'est, poussé par des vents favorables. Parmi les soldats qui avaient été blessés lors de la mutinerie, 2 sont parvenus à se rétablir, ce qui porte à 9 le nombre de légionnaires valides. Les autres sont morts, soit de la fièvre, soit de la gangrène. Plus personne ne vide l'eau qui s'accumule dans la cale.
 
 # L'espoir
 
-Le 23<sup>ème</sup> matin, une terre apparaît à l'horizon.
+Le 23<sup>ème</sup> matin, une terre apparaît à l'horizon. Le temps clair permet d'apercevoir une imposante montagne, que personne ne reconnait, probablement située à plus de 100 lieues du bateau. Au rythme actuel, il semble possible de l'atteindre en 3 jours de navigation. Les marins et les soldats encouragent les esclaves à se remettre au travail pour écoper l'eau mais ils ne sont alors plus qu'une douzaine et tous sont mourants.
+
+Les légionnaires et les marins s'accordent pour effectuer le travail eux mêmes. Ils sont tout juste assez nombreux pour empêcher le niveau de l'eau de monter mais ils ne parviennent pas à le faire redescendre.
