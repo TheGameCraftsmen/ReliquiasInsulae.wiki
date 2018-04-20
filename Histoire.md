@@ -28,4 +28,8 @@ Le 11<sup>ème</sup>, 12<sup>ème</sup> et 13<sup>ème</sup> jour passent sans q
 
 Dans la matinée du 14<sup>ème</sup> jour, des cris se font entendre dans le bateau de queue. Une mutinerie est en cours. Les esclaves de la trirème de tête profitent de l'agitation pour tenter de se libérer eux aussi mais ils ne sont pas assez nombreux à y parvenir &ndash;une vingtaine tout au plus&ndash; et ils sont promptement mis à mort par les soldats. Dans le bateau de queue, la situation est très différente : les mutins sont parvenus à prendre le contrôle du navire et à assassiner officiers, marins et légionnaires.
 
-Le capitaine ordonne qu'on charge la galère rebelle pour la couler mais la manœuvre échoue et les esclaves insurgés, armés d'épées volées aux légionnaires, sautent à l'abordage de la première trirème. Une violente bataille s'ensuit 
+Le capitaine ordonne qu'on charge la galère rebelle pour la couler mais la manœuvre échoue et les esclaves insurgés, armés d'épées volées aux légionnaires, sautent à l'abordage de la première trirème. Une violente bataille s'ensuit.
+
+La révolte est finalement matée mais le capitaine de la première trirème et le centurion Civilis meurent au combat. De nombreux légionnaires sont également blessés ou tués.
+
+Lors de la tentative ratée d'éperonnage, les 2 vaisseaux ont été endommagés et des voies d'eau sont ouverte
