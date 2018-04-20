@@ -56,8 +56,14 @@ Les réserves d'eau douce sont épuisées au cours du 22<sup>ème</sup> jour. Le
 
 # L'espoir
 
-Le 23<sup>ème</sup> matin, une terre apparaît à l'horizon. Le temps clair permet d'apercevoir une imposante montagne, que personne ne reconnait, probablement située à plus de 100 lieues du bateau. Au rythme actuel, il semble possible de l'atteindre en 3 jours de navigation. Les marins et les soldats encouragent les esclaves à se remettre au travail pour écoper l'eau mais ils ne sont alors plus qu'une douzaine et tous sont mourants.
+Le 23<sup>ème</sup> matin, une terre apparaît à l'horizon. Le temps clair permet d'apercevoir une imposante montagne, que personne ne reconnait, probablement située à plus de 100 lieues du bateau. Au rythme actuel, il semble possible de l'atteindre en 3 jours de navigation. Les officiers encouragent les esclaves à se remettre au travail pour écoper l'eau mais ces derniers ne sont plus qu'une douzaine et tous sont mourants.
 
 Les légionnaires et les marins s'accordent pour effectuer le travail eux mêmes. Ils sont tout juste assez nombreux pour empêcher le niveau de l'eau de monter mais ils ne parviennent pas à le faire redescendre.
 
-Le 24<sup>ème</sup> jour en fin d'après-midi, il reste environ 50 lieues à couvrir et il devient clair que la terre à l'horizon est une île volcanique.
+Le 24<sup>ème</sup> jour en fin d'après-midi, il reste environ 30 lieues à couvrir et il devient clair que la terre à l'horizon est une île volcanique d'environ 10 lieues de large. La montagne en son centre est immense : probablement plus de 10000 pieds de haut. Son sommet est couvert de neige.
+
+En début de soirée, le vent tourne et souffle puissamment vers l'ouest. Les marins doivent affaler les voiles pour que la trirème ne s'éloigne pas du but.
+
+Pendant toutes la 25<sup>ème</sup> journée, les vents contraires continuent de bloquer la progression du bateau. Les soldats eux mêmes commencent à souffrir de la déshydratation. Pendant la nuit, 2 d'entre eux meurent.
+
+Au matin du 26<sup>ème</sup> jour, l'équipage comprend que les 7 hommes valides restants (2 marins et 5 légionnaires) ne sont plus capables de maintenir le navire à flot. Quoi qu'il arrive, il va couler. Les hommes décident alors de tenter de rejoindre l'île à la nage.
