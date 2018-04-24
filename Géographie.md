@@ -8,7 +8,7 @@ Le climat au niveau de la mer est subtropical (comme au nord de la Floride, au s
 \
 \
 \
-Le volcan du nord-ouest est le plus élevé et est éteint. Le sommet est à une altitude d'environ 4000m et est recouvert de neiges éternelles. La température moyenne de jour est d'environ -10°C et dépasse rarement les 0°C. De nuit, elle peut descendre à -25°C.
+Le volcan du nord est le plus élevé et est éteint. Le sommet est à une altitude d'environ 4000m et est recouvert de neiges éternelles. La température moyenne de jour est d'environ -10°C et dépasse rarement les 0°C. De nuit, elle peut descendre à -25°C.
 
 Les flancs du volcan sont couverts de petits arbres et de roches anciennes non-métalliques. Au nord, un glacier descend jusqu'à une altitude de 2000m avant de fondre. Au sud, une falaise plonge directement dans la mer.
 \
