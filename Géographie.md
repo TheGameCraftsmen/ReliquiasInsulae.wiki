@@ -8,7 +8,9 @@ Le climat au niveau de la mer est subtropical (comme au nord de la Floride, au s
 \
 \
 \
-Le volcan du nord est le plus élevé et est éteint. Son sommet est à une altitude d'environ 4000m et est recouvert de neiges éternelles. La température moyenne de jour est d'environ -10°C et dépasse rarement les 0°C. De nuit, elle peut descendre à -25°C. Les flancs du volcan sont couverts de petits arbres et de roches anciennes non-métalliques. Au nord, un glacier descend jusqu'à une altitude de 2500m avant de fondre.
+Le volcan du nord est le plus élevé et est éteint. Son sommet est à une altitude d'environ 4000m et est recouvert de neiges éternelles. La température moyenne de jour est d'environ -10°C et dépasse rarement les 0°C. De nuit, elle peut descendre à -25°C.
+
+Les flancs du volcan sont couverts de petits arbres et de roches anciennes non-métalliques. Au nord, un glacier descend jusqu'à une altitude de 2500m avant de fondre.
 \
 \
 \
@@ -16,4 +18,6 @@ La montagne centrale est un volcan éteint haut d'environ 1500m. La caldeira con
 \
 \
 \
-Le volcan du sud-est est actif et culmine à 2500m. Plusieurs coulées de lave partent de son sommet et se dirigent vers l'est et le nord avant de se jeter dans la mer. Les faces sud et ouest sont couvertes de cendres riches en métaux. Des dégagements de soufre rendent certaines zones toxiques. Les animaux sont quasiment absents de toute cette zone. L'air est partiellement réchauffé par le magma. Sa température peut varier de 0°C à 50°C. Au sud, une falaise plonge directement dans la mer.
+Le volcan du sud-est est actif et culmine à 2500m. Plusieurs coulées de lave partent de son sommet et se dirigent vers l'ouest et le nord-est avant de se jeter dans la mer (ce qui isole la zone sud-est du reste de l'île). Cette zone, couverte de cendres riches en métaux et dépourvue de faune et de flore. Au sud, une falaise plonge directement dans la mer.
+
+Des dégagements de soufre rendent certaines zones toxiques. Les animaux sont quasiment absents de toute cette zone. L'air est partiellement réchauffé par le magma. Sa température peut varier de 0°C à 50°C. 
