@@ -14,7 +14,7 @@ Les flancs du volcan sont couverts de petits arbres et de roches anciennes non-m
 \
 \
 \
-La montagne centrale est un volcan éteint haut d'environ 1500m. La caldeira contient un large lac d'eau douce dont la température moyenne est de 5°C. Les pentes sont douces et contiennent une grande variété d'arbres hauts ainsi que des sources. La faune est abondante.
+La montagne centrale est un volcan éteint haut d'environ 1500m. La caldeira contient un large lac d'eau douce dont la température moyenne est de 5°C. Les pentes sont douces et fertiles. Elles contiennent une grande variété d'arbres hauts ainsi que des sources. La faune est abondante.
 \
 \
 \
