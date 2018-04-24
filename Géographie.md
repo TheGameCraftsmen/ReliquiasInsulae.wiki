@@ -20,4 +20,10 @@ La montagne centrale est un volcan éteint haut d'environ 1500m. La caldeira con
 \
 Le volcan du sud-est est actif et culmine à 2500m. Plusieurs coulées de lave partent de son sommet et se dirigent vers l'ouest et le nord-est avant de se jeter dans la mer, ce qui isole la zone sud-est du reste de l'île. Cette zone, couverte de cendres riches en métaux, est dépourvue de faune et de flore. Au sud du volcan, une falaise plonge directement dans la mer.
 
-Des dégagements de soufre toxiques s'échappent parfois de la roche. Même sur les pentes nord du volcan, les animaux sont quasiment absents. L'air est partiellement réchauffé par le magma. Sa température peut varier de 0°C à 50°C. 
+Des dégagements de soufre toxiques s'échappent parfois de la roche. Même sur la face nord, qui est tapissée d'un peu d'herbe, les animaux sont quasiment absents. L'air est partiellement réchauffé par le magma. Sa température peut varier de 0°C à 50°C.
+\
+\
+\
+L'extrémité nord-est de l'île a été habitée et comporte plusieurs bâtiments en ruine ainsi que des cadavres humains mutilés.
+
+Une dizaine (?) de mines désaffectées sont réparties sur l'ensemble de l'île.
