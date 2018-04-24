@@ -1,8 +1,8 @@
 Le terrain de jeu est une île inspirée de la Grande île d'Hawaï et de la Réunion.
 
-Il a une forme approximativement circulaire et fait entre 30 et 50km de diamètre.
+Il a une forme approximativement circulaire et fait entre 40 et 60km de diamètre.
 
-L'île abrite 3 hauts volcans dont 1 actif.
+L'île abrite 3 hauts volcans (au nord, centre et sud-est) dont 1 actif (celui du sud-est).
 
 Le climat au niveau de la mer est subtropical (comme au nord de la Floride, au sud du Japon, à l'est de la Chine) avec des températures moyennes de 15°C pouvant varier de 5°C à 30°C selon l'heure et la saison. Les vents dominants viennent de l'ouest et apportent des nuages qui butent partiellement contre les montagnes. Ainsi, la côte ouest est très arrosée et dispose d'une végétation abondante (parfois proche de la jungle). La face orientale est plus aride (végétation de type "steppe").
 \
