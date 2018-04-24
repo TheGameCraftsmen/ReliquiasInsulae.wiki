@@ -1,6 +1,6 @@
-Le terrain de jeu est une île inspirée de la Grande île d'Hawaï et de la Réunion.
+L'aire de jeux est une île inspirée de la Grande île d'Hawaï et de la Réunion.
 
-Il a une forme approximativement circulaire et fait entre 40 et 60km de diamètre.
+Elle a une forme approximativement circulaire et fait entre 40 et 60km de diamètre.
 
 L'île abrite 3 hauts volcans (au nord, centre et sud-est) dont 1 actif (celui du sud-est).
 
