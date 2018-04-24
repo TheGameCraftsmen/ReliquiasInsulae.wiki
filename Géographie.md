@@ -24,6 +24,6 @@ Des dégagements de soufre toxiques s'échappent parfois de la roche. Même sur 
 \
 \
 \
-L'extrémité nord-est de l'île a été habitée, une centaine d'années avant l'époque du jeu. Elle comporte plusieurs bâtiments en ruine : maisons, greniers, puits, temple, cimetière, marché (forum) et quelques traces d'un port. Les bâtiments sont reliés par des routes pavées.
+L'extrémité nord-est de l'île a été habitée, une centaine d'années avant l'époque du jeu. Elle comporte plusieurs bâtiments en ruine : maisons, greniers, puits, temple, cimetière, marché (forum), statues, jardins et quelques traces d'un port. Les bâtiments sont reliés par des routes pavées.
 
 Une vingtaine de mines de métaux (fer, cuivre et étain) désaffectées sont réparties sur l'ensemble de l'île. Quelques abris, en ruine eux aussi, parsèment les flancs des montagnes.
