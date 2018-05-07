@@ -1,5 +1,3 @@
-# Recettes
-
 ## Armes 
 
 ## Extraction
