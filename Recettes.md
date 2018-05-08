@@ -2,15 +2,15 @@
 
 Couteau silex : 1 pierre, 2 silex
 
-Couteau métal
+Couteau métal : 6 metal
 
-Epee
+Epee : 20 metal
 
 Lance silex : 5 bois, 3 silex, 1 pierre
 
-Lance metal
+Lance metal : 5 bois, 7 metal
 
-Arc
+Arc :5 bois, 10 fibres
 
 Fleches pointes bois
 
@@ -18,46 +18,46 @@ Fleches pointes silex
 
 Fleches pointes metal
 
-Carquois végétal
+Carquois végétal : 8 branchages, 4 fibres
 
-Carquois cuir
+Carquois cuir : 6 cuirs
 
 ## Extraction / Outils
 
 Pioche en pierre : 3 pierres, 3 bois, 3 branchages
 
-Hache en pierre : 1 pierre, 3 silex, 3 bois
+Hache en pierre : 1 pierre, 3 silex, 3 bois, 3 branchages
 
-Pioche en métal : 5 metal
+Pioche en métal : 3 metal, 5 bois
 
-Hache en métal
+Hache en métal : 5 metal, 5 bois
 
-Marteau
+Marteau : 2 metal, 3 bois
 
-Serpe
+Serpe : 3 metal, 2 bois
 
-Canne à pêche
+Canne à pêche : 3 bois, 2 branchages, 8 fibres
 
 ## Pièges
 
-Piège à lapin
+Piège à lapin : 3 branchages, 5 fibres
 
-Piège à loup
+Piège à loup : 15 metal
 
 
 ## Vetements
 
-Chapeau végétal
+Chapeau végétal : 5 branchage, 5 fibres
 
-Chapeau lin tissé
+Chapeau lin tissé : 5 lins
 
-Chapeau cuir
+Chapeau cuir : 7 cuirs
 
-Pantalon végétal
+Pantalon végétal : 10 branchages, 10 fibres
 
-Pantalon lin tissé
+Pantalon lin tissé : 15 lins
 
-Pantalon cuir
+Pantalon cuir : 10 cuirs
 
 Chemise végétal
 
