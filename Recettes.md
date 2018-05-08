@@ -22,6 +22,8 @@ Carquois végétal : 8 branchages, 4 fibres
 
 Carquois cuir : 6 cuirs
 
+baton
+
 ## Extraction / Outils
 
 Pioche en pierre : 3 pierres, 3 bois, 3 branchages
@@ -43,6 +45,8 @@ Canne à pêche : 3 bois, 2 branchages, 8 fibres
 Piège à lapin : 3 branchages, 5 fibres
 
 Piège à loup : 15 metal
+
+filet de peche
 
 
 ## Vetements
@@ -78,6 +82,14 @@ Botte végétale
 Botte cuir
 
 ## Armures
+
+bouclier végétal
+
+bouclier en cuir
+
+bouclier en bois
+
+bouclier en bois serti métal
 
 ## Habitats
 
@@ -139,6 +151,12 @@ Feu de camp
 Torche
 
 Coffre
+
+aiguille
+
+amphore
+
+
 
 
 
