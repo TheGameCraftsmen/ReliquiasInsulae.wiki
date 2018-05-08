@@ -1,12 +1,12 @@
 ## Armes 
 
-Couteau silex
+Couteau silex : 1 pierre, 2 silex
 
 Couteau métal
 
 Epee
 
-Lance silex
+Lance silex : 5 bois, 3 silex, 1 pierre
 
 Lance metal
 
@@ -24,11 +24,11 @@ Carquois cuir
 
 ## Extraction / Outils
 
-Pioche en pierre
+Pioche en pierre : 3 pierres, 3 bois, 3 branchages
 
-Hache en pierre
+Hache en pierre : 1 pierre, 3 silex, 3 bois
 
-Pioche en métal
+Pioche en métal : 5 metal
 
 Hache en métal
 
