@@ -124,7 +124,9 @@ Coffre Bois
 
 ## Ateliers
 
-Forge
+Forge rudimentaire
+
+Forge avancé (tout équipé)
 
 Métier à tisser
 
