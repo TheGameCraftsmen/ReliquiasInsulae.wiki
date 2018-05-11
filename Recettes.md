@@ -4,8 +4,6 @@ Couteau silex : 1 pierre, 2 silex
 
 Couteau métal : 6 metal
 
-Epee : 20 metal
-
 Lance silex : 5 bois, 3 silex, 1 pierre
 
 Lance metal : 5 bois, 7 metal
