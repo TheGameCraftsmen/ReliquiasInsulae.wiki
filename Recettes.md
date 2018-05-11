@@ -103,10 +103,6 @@ Mur Maison Bois
 
 Mur Maison Pierre
 
-Fenetre maison végétal
-
-Fenetre maison bois
-
 Porte maison vegetal
 
 Porte maison bois
