@@ -22,6 +22,12 @@ Carquois cuir : 6 cuirs
 
 baton
 
+Fronde
+
+bolas
+
+sarbacane
+
 ## Extraction / Outils
 
 Pioche en pierre : 3 pierres, 3 bois, 3 branchages
@@ -38,6 +44,8 @@ Serpe : 3 metal, 2 bois
 
 Canne à pêche : 3 bois, 2 branchages, 8 fibres
 
+filet de pêche
+
 ## Pièges
 
 Piège à lapin : 3 branchages, 5 fibres
@@ -45,6 +53,8 @@ Piège à lapin : 3 branchages, 5 fibres
 Piège à loup : 15 metal
 
 filet de peche
+
+harpon
 
 
 ## Vetements
@@ -152,7 +162,11 @@ Coffre
 
 aiguille
 
-amphore
+Amphore
+
+Flacon
+
+Malle en osier
 
 
 
