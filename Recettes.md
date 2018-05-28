@@ -1,14 +1,27 @@
 ## Armes 
 
-Couteau silex : 1 pierre, 2 silex
+###Couteau silex : 1 pierre, 2 silex
+- Etape de fabrication 1  : à la main
 
-Couteau métal : 6 metal
+###Couteau métal : 6 metal
+- Etape de fabrication 1 : forge
 
-Lance silex : 5 bois, 3 silex, 1 pierre
-
-Lance metal : 5 bois, 7 metal
+###Lance silex : 5 bois, 3 silex, 1 pierre
+- Etape de fabrication 3
+- Hampe : main
+- Lame : main
+- Assemblage : main
+ 
+###Lance metal : 5 bois, 7 metal
+- Etape de fabrication
+- Hampe : Atelier bois
+- Lame : Forge
+- Assemblage : main
 
 Arc :5 bois, 10 fibres
+
+Arc composite : 5 bois, 3 os/3 cuir, 10 fibres
+
 
 Fleches pointes bois
 
