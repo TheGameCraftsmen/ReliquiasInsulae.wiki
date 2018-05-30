@@ -1,9 +1,9 @@
 ## Armes 
 
 ### Couteau silex : 1 pierre, 2 silex
-- Etape de fabrication 1  : Ã  la main
+- Etape de fabrication 1  : à la main
 
-### Couteau mÃ©tal : 6 metal
+### Couteau métal : 6 metal
 - Etape de fabrication 1 : forge
 
 ### Lance silex : 5 bois, 3 silex, 1 pierre
@@ -13,33 +13,63 @@
 - Assemblage : main
  
 ### Lance metal : 5 bois, 7 metal
-- Etape de fabrication
+- Etape de fabrication : 3
 - Hampe : Atelier bois
 - Lame : Forge
 - Assemblage : main
 
-Arc :5 bois, 10 fibres
+### Arc :5 bois, 10 fibres
+- Etape de fabrication 3
+- arc : atelier bois
+- Corde : Atelier de tissage
+- Assemblage : main
 
-Arc composite : 5 bois, 3 os/3 cuir, 10 fibres
+### Arc composite : 5 bois, 3 os/3 cuir, 10 fibres
+- Etape de fabrication 4
+- arc : atelier bois
+- arc renforcement : main
+- Corde : Atelier de tissage
+- Assemblage : main
 
+### Fleches pointes bois : 1 bois
+- Etape de fabrication 1 : à la main
 
-Fleches pointes bois
+### Fleches pointes silex : 1 bois, 1 silex, 1 pierre, 2 fibres
+- Etape de fabrication : 3
+- fleche : à la main
+- silex : à la main
+- assemblage : à la main
 
-Fleches pointes silex
+### Fleches pointes metal : 1 bois, 1 fer, 2 plumes
+- Etape de fabrication : 4
+- fleche : à la main
+- plumes : à la main
+- pointe en fer : forge
+- assemblage : à la main
 
-Fleches pointes metal
+### Carquois végétal : 8 branchages, 4 fibres
+- etape de fabrication : 1
+- osier : à la main
 
-Carquois vÃ©gÃ©tal : 8 branchages, 4 fibres
+### Carquois cuir : 6 cuirs
+- etape de fabrication : 1
+- carquois : atelier du cuir
 
-Carquois cuir : 6 cuirs
+### baton : 4 bois
+- etape de fabrication : 1
 
-baton
+### Fronde : 3 cuirs
+- etape de fabrication : 1
+- fronde : atelier du cuir
 
-Fronde
+### bolas : 4 pierres, 10 fibres
+- etape de fabrication : 2
+- ficelle : atelier de tissage
+- assemblage : à la main
 
-bolas
-
-sarbacane
+### sarbacane : 3 bois
+- etape de fabrication : 1
+- sarbacane : atelier du bois
 
 ## Extraction / Outils
 
@@ -47,23 +77,23 @@ Pioche en pierre : 3 pierres, 3 bois, 3 branchages
 
 Hache en pierre : 1 pierre, 3 silex, 3 bois, 3 branchages
 
-Pioche en mÃ©tal : 3 metal, 5 bois
+Pioche en métal : 3 metal, 5 bois
 
-Hache en mÃ©tal : 5 metal, 5 bois
+Hache en métal : 5 metal, 5 bois
 
 Marteau : 2 metal, 3 bois
 
 Serpe : 3 metal, 2 bois
 
-Canne Ã  pÃªche : 3 bois, 2 branchages, 8 fibres
+Canne à pêche : 3 bois, 2 branchages, 8 fibres
 
-filet de pÃªche
+filet de pêche
 
-## PiÃ¨ges
+## Pièges
 
-PiÃ¨ge Ã  lapin : 3 branchages, 5 fibres
+Piège à lapin : 3 branchages, 5 fibres
 
-PiÃ¨ge Ã  loup : 15 metal
+Piège à loup : 15 metal
 
 filet de peche
 
@@ -72,53 +102,53 @@ harpon
 
 ## Vetements
 
-Chapeau vÃ©gÃ©tal : 5 branchage, 5 fibres
+Chapeau végétal : 5 branchage, 5 fibres
 
-Chapeau lin tissÃ© : 5 lins
+Chapeau lin tissé : 5 lins
 
 Chapeau cuir : 7 cuirs
 
-Pantalon vÃ©gÃ©tal : 10 branchages, 10 fibres
+Pantalon végétal : 10 branchages, 10 fibres
 
-Pantalon lin tissÃ© : 15 lins
+Pantalon lin tissé : 15 lins
 
 Pantalon cuir : 10 cuirs
 
-Chemise vÃ©gÃ©tal
+Chemise végétal
 
-Chemise lin tissÃ©
+Chemise lin tissé
 
 Chemise cuir
 
-Veste lin tissÃ©
+Veste lin tissé
 
 Veste cuir
 
-Sandale vÃ©gÃ©tale
+Sandale végétale
 
 Sandale cuir
 
-Botte vÃ©gÃ©tale
+Botte végétale
 
 Botte cuir
 
 ## Armures
 
-bouclier vÃ©gÃ©tal
+bouclier végétal
 
 bouclier en cuir
 
 bouclier en bois
 
-bouclier en bois serti mÃ©tal
+bouclier en bois serti métal
 
 ## Habitats
 
-Tente vÃ©gÃ©tale
+Tente végétale
 
-Tente lin tissÃ©
+Tente lin tissé
 
-Mur Maison vÃ©gÃ©tal
+Mur Maison végétal
 
 Mur Maison Bois
 
@@ -128,13 +158,13 @@ Porte maison vegetal
 
 Porte maison bois
 
-Toit maison vÃ©gÃ©tal
+Toit maison végétal
 
 Toit maison bois
 
 Toit maison pierre
 
-Coffre vÃ©gÃ©tal
+Coffre végétal
 
 Coffre Bois
 
@@ -143,15 +173,15 @@ Coffre Bois
 
 Forge 
 
-Four Ã  briques
+Four à briques
 
-MÃ©tier de potier
+Métier de potier
 
-MÃ©tier Ã  tisser
+Métier à tisser
 
-MÃ©tier Ã  cuir
+Métier à cuir
 
-Tourneuse Ã  bois
+Tourneuse à bois
 
 ## Consommables
 
@@ -161,7 +191,7 @@ Potion revitalisante
 
 Alcool
 
-Gourde vÃ©gÃ©tale
+Gourde végétale
 
 Gourde Cuir
 
@@ -181,7 +211,15 @@ Flacon
 
 Malle en osier
 
+## Ateliers
 
+Atelier de tissage (produit ficelle, pièce de tissu)
+
+Forge (fond le minerai, crée des pièces de métal)
+
+Atelier du cuir (produit des pièces de cuir)
+
+Atelier du bois (produit des pièces de bois nécessitant des outils)
 
 
 
